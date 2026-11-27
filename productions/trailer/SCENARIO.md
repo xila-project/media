@@ -74,7 +74,7 @@ system-alive
 
 Around it the rest of the world keeps moving. **“An application can fail.”** **“Xila keeps running.”** Supporting: **“Built in Rust.”**
 
-_Proof:_ Applications `executables/wasm/src/host/execution.rs` (fuel quanta, trap propagation), `tests/runtime.rs` (`unreachable`, host failure, competing-task progress). _Capture:_ Docker runtime with a read-only fixture mount, as documented in `how-to/run-container-guest.md`.
+_Proof:_ Applications `executables/wasm/src/host/execution.rs` (fuel quanta, trap propagation), `tests/runtime.rs` (`unreachable`, host failure, competing-task progress). _Capture:_ Docker runtime with a read-only fixture mount, as documented in `how-to/run-xila-with-docker.md`.
 
 ### 01:16–01:28 — Where it is going
 
